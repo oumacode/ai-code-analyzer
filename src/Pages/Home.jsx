@@ -26,7 +26,7 @@ function Home() {
           <div className="mt-10 flex items-center justify-center">
             <a
               href="#"
-              className="rounded-md bg-[#fafafa] px-6 py-3 text-sm font-semibold text-black hover:scale-105  focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 rounded-full"
+              className="rounded-md bg-[#fafafa] px-6 py-3 text-sm font-semibold text-black hover:scale-105  rounded-full"
             >
               Start Reviewing
             </a>
