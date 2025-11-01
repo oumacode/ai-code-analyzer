@@ -14,9 +14,9 @@ export default function Form({ onSubmit }) {
       onSubmit={handleSubmit}
       className="max-w-md bg-gray-900/70 backdrop-blur-sm border border-gray-800 rounded-2xl p-8 shadow-xl text-center"
     >
-      <h1 className="text-2xl font-semibold text-indigo-400">
-        Review Your Code
-      </h1>
+          <h1 className="text-4xl font-semibold tracking-tight text-white sm:text-2xl">
+            Review your code
+          </h1>
       <p className="text-gray-400 text-sm mb-8">
         Enter your GitHub username and repository to get started
       </p>
@@ -63,12 +63,14 @@ export default function Form({ onSubmit }) {
           </p>
         </div>
       </div>
-      <button
-        type="submit"
-        className="mt-8 rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
-      >
-        Analyze your code
-      </button>
+                <div className="mt-10 flex items-center justify-center">
+            <a
+              href="#"
+              className="rounded-md bg-[#fafafa] px-6 py-3 text-sm font-semibold text-black hover:scale-105  focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 rounded-full"
+            >
+              Analyse code
+            </a>
+          </div>
     </form>
   );
 }
